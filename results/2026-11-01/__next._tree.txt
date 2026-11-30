@@ -1,0 +1,5 @@
+:HL["/golden-shark-public/_next/static/css/940539bb8b7bc85e.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"drawDate","t":"d","k":"2026-11-01","s":[]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"results","h":96,"c":"$Q2"}]]
+0:{"b":"MQjxc8lR7dDUOvwyxMYoC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
