@@ -1,6 +1,6 @@
 :HL["/golden-shark-public/_next/static/css/bdb73ddea1de7df7.css","style"]
-:HL["/golden-shark-public/_next/static/css/d62109f6ec3d9351.css","style"]
+:HL["/golden-shark-public/_next/static/css/2967058497fca9c6.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"result","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"check","h":96,"c":"$Q2"}]]
-0:{"b":"mf9S-qN4Cykee5GiOQiiB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mebtBQZm37IuAUC7c2I5p","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
