@@ -1,0 +1,3 @@
+User-Agent: *
+
+Sitemap: https://chokchai10.github.io/golden-shark-public/sitemap.xml
