@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="th">
+<meta charset="utf-8">
+<meta name="referrer" content="origin">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' https://static.cloudflareinsights.com/beacon.min.js; connect-src https://cloudflareinsights.com/cdn-cgi/rum; base-uri 'none'; form-action 'none'">
+<title>GOLDEN SHARK · Web Analytics</title>
+<script>
+(() => {
+  const parentOrigin = "https://chokchai10.github.io";
+  const frameOrigin = "https://chokchai10.github.io.";
+  if (parent === window || location.origin !== frameOrigin || self.origin !== frameOrigin ||
+      location.pathname !== "/golden-shark-public/cloudflare-analytics.html" ||
+      location.search || location.hash || document.referrer !== parentOrigin + "/") return;
+
+  // Cloudflare also reports when a document is hidden or discarded. The isolated
+  // frame only measures its initial load, so leaving or withdrawing cannot flush it.
+  for (const type of ["visibilitychange", "pagehide", "beforeunload", "unload", "freeze"]) {
+    window.addEventListener(type, (event) => event.stopImmediatePropagation(), true);
+  }
+
+  function start(event) {
+    if (event.source !== parent || event.origin !== parentOrigin || event.data !== "golden-shark:cloudflare-consent") return;
+    window.removeEventListener("message", start);
+    const script = document.createElement("script");
+    script.type = "module";
+    script.src = "https://static.cloudflareinsights.com/beacon.min.js";
+    script.dataset.cfBeacon = JSON.stringify({ token: "acc63b7f0f1a4a59b82040670b4c4530", spa: false });
+    document.head.append(script);
+  }
+  window.addEventListener("message", start);
+})();
+</script>
